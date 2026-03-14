@@ -17,7 +17,7 @@
 
 ## Скачать
 
-### [⬇ Скачать последнюю версию](https://github.com/raidvoice/raidvoice-club-local/releases/latest)
+### [Скачать последнюю версию](https://github.com/raidvoice/raidvoice-club-local/releases/latest)
 
 Каждый релиз содержит два инсталлера:
 
@@ -71,18 +71,9 @@ RaidVoice Club Local — on-premises голосовой чат для компь
 - Микрофон
 - Подключение к LAN клуба
 
-## Тарифы
+## Тарифы и пробный период
 
-| Тариф | Подключений | Цена |
-|-------|-------------|------|
-| Starter | 10 | 520 ₽/мес |
-| Basic | 20 | 1 040 ₽/мес |
-| Standard | 30 | 1 560 ₽/мес |
-| Business | 50 | 2 600 ₽/мес |
-| Pro | 100 | 5 200 ₽/мес |
-| Unlimited | ∞ | 7 300 ₽/мес |
-
-Скидки при оплате за период: 3 мес — 5%, 6 мес — 10%, 12 мес — 15%.
+Подробности на сайте: [raidvoice.ru/club-local](https://raidvoice.ru/club-local#pricing)
 
 **14 дней бесплатного пробного периода** без привязки карты.
 
